@@ -136,8 +136,8 @@ def now_str():
 # ======================================
 
 def main():
-    st.set_page_config(page_title="AHP Confronto a Coppie - Disciplinare", layout="wide")
-    st.title("AHP - Confronto a Coppie (Disciplinare)")
+    st.set_page_config(page_title="AHP Confronto a Coppie", layout="wide")
+    st.title("AHP - Confronto a Coppie")
 
     # -----------------------------
     # Sidebar: Impostazioni di gara
@@ -421,7 +421,7 @@ def main():
     # ======================================
     # Export Excel
     # ======================================
-    if report_data and st.button("🔽 Esporta Excel completo (disciplinare)"):
+    if report_data and st.button("🔽 Esporta Excel completo"):
         buf = io.BytesIO()
         with pd.ExcelWriter(buf, engine="xlsxwriter") as writer:
             workbook = writer.book
